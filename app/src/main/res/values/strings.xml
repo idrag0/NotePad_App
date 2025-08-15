@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">NotePad</string>
+    <string name="description">Description</string>
+    <string name="title">Title</string>
+    <string name="hint_text">Priority</string>
+    <string name="search">Search</string>
+    <string-array name="priorityList">
+        <item>High</item>
+        <item>Medium</item>
+        <item>Low</item>
+    </string-array>
+
+</resources>
